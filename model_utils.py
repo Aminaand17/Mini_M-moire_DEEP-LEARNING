@@ -43,7 +43,7 @@ CLASS_COLORS = {
 }
 
 N_CLASSES = len(CLASS_NAMES)
-TARGET_SIZE = (256, 256)
+TARGET_SIZE = (512, 512)
 
 
 # --- Architecture (identique au notebook d'entraînement, V2) ------------------------------
